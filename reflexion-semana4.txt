@@ -1,0 +1,17 @@
+Construir herramientas tecnológicas propias usando tecnologías abiertas como Node.js
+es fundamental para que las comunidades y organizaciones ciudadanas logren autonomía
+digital real. Al no depender de plataformas privadas o costosas, cualquier grupo puede
+desarrollar soluciones adaptadas exactamente a sus necesidades, sin limitaciones impuestas
+por terceros ni tarifas que resulten inaccesibles para iniciativas sin fines de lucro.
+
+Node.js, al ser de código abierto y gratuito, democratiza el acceso al desarrollo de
+software: no se requiere pagar licencias ni cumplir condiciones comerciales. Esto permite
+que colectivos vecinales, organizaciones sociales o grupos estudiantiles construyan desde
+aplicaciones de gestión comunitaria hasta plataformas de denuncia ciudadana, conservando
+el control total sobre sus datos y su infraestructura.
+
+Además, el aprendizaje de estas tecnologías fortalece las capacidades locales: cada persona
+que aprende a programar con herramientas abiertas se convierte en un recurso para su
+comunidad, reduciendo la dependencia de expertos externos. En un mundo cada vez más digital,
+la soberanía tecnológica no es un lujo, sino una condición necesaria para la participación
+equitativa y el ejercicio pleno de la ciudadanía.
